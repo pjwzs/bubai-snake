@@ -1,0 +1,16 @@
+{
+  "name": "不白 · 玉米蛇记录",
+  "short_name": "不白记录",
+  "description": "玉米蛇的喂食、体重、蜕皮、排泄记录本，自动计算喂食周期与增重曲线。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6EF",
+  "theme_color": "#C2410C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
